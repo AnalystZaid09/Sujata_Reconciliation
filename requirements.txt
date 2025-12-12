@@ -3,3 +3,5 @@ pandas
 openpyxl 
 azure-ai-documentintelligence 
 azure-core
+dotenv
+
